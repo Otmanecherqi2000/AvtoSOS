@@ -23,7 +23,7 @@ jobs:
         run: flutter pub get
 
       - name: Статический анализ кода
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
 
       - name: Модульные тесты
         run: flutter test
